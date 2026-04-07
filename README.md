@@ -4,7 +4,7 @@
 ---
 
 **Domain:** Agriculture Technology (AgriTech)  
-**Project Status:** ✅ **COMPLETED**  
+**Project Status:** **COMPLETED**  
 **Created By:** Parth B Mistry
 
 ---
@@ -124,10 +124,10 @@ Step 5: Get answer instantly with confidence level
 **3. Confidence Score**
 - Shows how confident the system is (0-100%)
 - Color-coded:
-  - 🎯 90-100% = Very High (Trust completely)
-  - ✅ 75-89% = High (Safe to proceed)
-  - ⚠️ 60-74% = Moderate (Consider alternatives)
-  - ⚠️ Below 60% = Low (Consult expert)
+  - 90-100% = Very High (Trust completely)
+  - 75-89% = High (Safe to proceed)
+  - 60-74% = Moderate (Consider alternatives)
+  - Below 60% = Low (Consult expert)
 
 **4. Top 3 Recommendations**
 - Not just one crop, but top 3 options
@@ -480,7 +480,7 @@ Too many features = confusion. Users got lost in options.
 
 ---
 
-## 📁 Project Folder Structure
+## Project Folder Structure
 
 ```
 Crop_Recommendation_Using_Machine_Learning/
@@ -519,7 +519,7 @@ Crop_Recommendation_Using_Machine_Learning/
 
 ---
 
-## 🚀 Installation & Usage
+## Installation & Usage
 
 ### Quick Start
 
@@ -542,7 +542,7 @@ streamlit run agro_sage_app.py
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
 ✅ **96.5% Accuracy** - Highly reliable predictions  
 ✅ **5 Feature Pages** - Complete user experience  
@@ -554,7 +554,7 @@ streamlit run agro_sage_app.py
 
 ---
 
-## 📊 Technical Highlights
+## Technical Highlights
 
 - **Input Parameters:** 7 (N, P, K, Temp, Humidity, pH, Rainfall)
 - **Output:** Crop name + Confidence score + Top 3 alternatives
@@ -566,7 +566,7 @@ streamlit run agro_sage_app.py
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Developed By
 
 **Parth B Mistry**
 
